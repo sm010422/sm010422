@@ -127,48 +127,48 @@ Sunday                   1190 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 31 mins       ███████████░░░░░░░░░░░░░░   42.88 % 
-C++                      1 hr 38 mins        ███████░░░░░░░░░░░░░░░░░░   27.94 % 
-Markdown                 1 hr 8 mins         █████░░░░░░░░░░░░░░░░░░░░   19.30 % 
-C                        16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
-JavaScript               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
+Other                    3 hrs 19 mins       ████████████░░░░░░░░░░░░░   49.38 % 
+C++                      2 hrs 50 mins       ███████████░░░░░░░░░░░░░░   42.27 % 
+C                        16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
+JavaScript               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
 
 🔥 Editors: 
-Ghostty                  2 hrs 33 mins       ███████████░░░░░░░░░░░░░░   43.42 % 
-Neovim                   2 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   40.21 % 
-Claude Code              57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
+Neovim                   3 hrs 18 mins       ████████████░░░░░░░░░░░░░   48.99 % 
+Ghostty                  3 hrs 5 mins        ███████████░░░░░░░░░░░░░░   45.78 % 
+Claude Code              21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
 
 🐱‍💻 Projects: 
-frontend-platform-assignm3 hrs 3 mins        █████████████░░░░░░░░░░░░   52.02 % 
-Unknown Project          1 hr 55 mins        ████████░░░░░░░░░░░░░░░░░   32.55 % 
-nvim                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
-terminal_backup          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
-openwhispr               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
+Unknown Project          3 hrs 7 mins        ████████████░░░░░░░░░░░░░   46.30 % 
+frontend-platform-assignm1 hr 40 mins        ██████░░░░░░░░░░░░░░░░░░░   24.88 % 
+nvim                     1 hr 28 mins        █████░░░░░░░░░░░░░░░░░░░░   21.85 % 
+terminal_backup          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+openwhispr               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
 
 💻 Operating System: 
-Mac                      5 hrs 53 mins       █████████████████████████   100.00 % 
+Mac                      6 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 18 mins (22.22%)
+⏱ AI Coding Time: 25 mins (6.23%)
 
-✍️ 375 lines written by AI, 482 lines written by hand (43.76% AI-written)
+✍️ 0 lines written by AI, 601 lines written by hand (0.0% AI-written)
 
-🔤 984,066 Input Tokens, 115,331 Output Tokens
+🔤 265,226 Input Tokens, 31,894 Output Tokens
 
-💵 $9.90 Estimated AI Cost This Week
+💵 $2.35 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 28 AI Prompts
+🧠 7 AI Sessions, 19 AI Prompts
 
-Opus                     398 lines           █████████████████████████   100.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 43.76% of written lines came from AI
-📄 Detailed Prompter — average 790 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 58 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 59.39% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -184,7 +184,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 23:57:59 UTC
+ Last Updated on 30/11/2026 00:41:50 UTC
 <!--END_SECTION:waka-->
 
 </details>
