@@ -88,7 +88,7 @@
 > 💡 **Other** is terminal time tracked by WakaTime (tmux, zsh, etc.)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-187%20hrs%2055%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-187%20hrs%2057%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -127,50 +127,50 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    6 hrs 50 mins       ████████████████░░░░░░░░░   65.29 % 
-C++                      1 hr 36 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
-Python                   1 hr 29 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Markdown                 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
-HTML                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+Other                    5 hrs 52 mins       ██████████████████░░░░░░░   70.73 % 
+Python                   1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   18.03 % 
+C++                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
+Markdown                 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+HTML                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
 
 🔥 Editors: 
-Ghostty                  4 hrs 57 mins       ████████████░░░░░░░░░░░░░   47.34 % 
-Neovim                   3 hrs 6 mins        ███████░░░░░░░░░░░░░░░░░░   29.76 % 
-Claude Code              1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-Antigravity Desktop      41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+Ghostty                  3 hrs 57 mins       ████████████░░░░░░░░░░░░░   47.71 % 
+Neovim                   1 hr 54 mins        ██████░░░░░░░░░░░░░░░░░░░   23.02 % 
+Claude Code              1 hr 43 mins        █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
+Antigravity Desktop      41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
 
 🐱‍💻 Projects: 
-nvim                     3 hrs 32 mins       ████████░░░░░░░░░░░░░░░░░   33.84 % 
-Unknown Project          3 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.58 % 
-main.py                  2 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
-personal-knowledge-graph-35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-과제1_배포파일                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+nvim                     2 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   30.24 % 
+main.py                  2 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   26.13 % 
+Unknown Project          1 hr 53 mins        ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
+personal-knowledge-graph-35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
+과제1_배포파일                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.21 % 
 
 💻 Operating System: 
-Mac                      10 hrs 28 mins      █████████████████████████   100.00 % 
+Mac                      8 hrs 17 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 25 mins (32.72%)
+⏱ AI Coding Time: 3 hrs 27 mins (41.65%)
 
-✍️ 301 lines written by AI, 228 lines written by hand (56.9% AI-written)
+✍️ 301 lines written by AI, 88 lines written by hand (77.38% AI-written)
 
-🔤 522,899 Input Tokens, 114,355 Output Tokens
+🔤 556,609 Input Tokens, 115,548 Output Tokens
 
-💵 $6.42 Estimated AI Cost This Week
+💵 $6.61 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 88 AI Prompts
+🧠 11 AI Sessions, 89 AI Prompts
 
 Opus                     367 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 56.9% of written lines came from AI
-📄 Detailed Prompter — average 616 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 46.66% of changed lines were hand-edited
+🤖 AI-Driven — 77.38% of written lines came from AI
+📄 Detailed Prompter — average 610 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 29.96% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -186,7 +186,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 00:31:44 UTC
+ Last Updated on 07/12/2026 00:36:54 UTC
 <!--END_SECTION:waka-->
 
 </details>
