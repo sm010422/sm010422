@@ -127,28 +127,31 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 2 mins        █████████████████████████   100.00 % 
+Other                    2 hrs 36 mins       █████████████████████░░░░   82.19 % 
+C                        33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
 
 🔥 Editors: 
-Ghostty                  1 hr 24 mins        █████████████████░░░░░░░░   69.08 % 
-Claude Code              37 mins             ████████░░░░░░░░░░░░░░░░░   30.92 % 
+Ghostty                  1 hr 58 mins        ████████████████░░░░░░░░░   62.26 % 
+Claude Code              37 mins             █████░░░░░░░░░░░░░░░░░░░░   19.93 % 
+Neovim                   33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
 
 🐱‍💻 Projects: 
-main.py                  1 hr 24 mins        █████████████████░░░░░░░░   69.08 % 
-personal-knowledge-graph-35 mins             ███████░░░░░░░░░░░░░░░░░░   29.38 % 
-lab20-cond               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
-homework                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+main.py                  1 hr 58 mins        ████████████████░░░░░░░░░   62.26 % 
+personal-knowledge-graph-35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
+Unknown Project          33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
+lab20-cond               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+homework                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 💻 Operating System: 
-Mac                      2 hrs 2 mins        █████████████████████████   100.00 % 
+Mac                      3 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 48 mins (39.35%)
+⏱ AI Coding Time: 48 mins (25.35%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 0 lines written by AI, 49 lines written by hand (0.0% AI-written)
 
 🔤 187,253 Input Tokens, 38,839 Output Tokens
 
@@ -160,10 +163,10 @@ Opus                     0 lines             ░░░░░░░░░░░�
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
 📝 Concise Prompter — average 96 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -179,7 +182,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 03:57:30 UTC
+ Last Updated on 10/12/2026 07:54:35 UTC
 <!--END_SECTION:waka-->
 
 </details>
