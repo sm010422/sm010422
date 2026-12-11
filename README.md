@@ -127,45 +127,44 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 36 mins       █████████████████████░░░░   82.19 % 
-C                        33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
+Other                    1 hr 46 mins        ██████████████████░░░░░░░   72.35 % 
+C                        40 mins             ███████░░░░░░░░░░░░░░░░░░   27.65 % 
 
 🔥 Editors: 
-Ghostty                  1 hr 58 mins        ████████████████░░░░░░░░░   62.26 % 
-Claude Code              37 mins             █████░░░░░░░░░░░░░░░░░░░░   19.93 % 
-Neovim                   33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
+Ghostty                  1 hr 44 mins        ██████████████████░░░░░░░   71.07 % 
+Neovim                   40 mins             ███████░░░░░░░░░░░░░░░░░░   27.65 % 
+Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 
 🐱‍💻 Projects: 
-main.py                  1 hr 58 mins        ████████████████░░░░░░░░░   62.26 % 
-personal-knowledge-graph-35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
-Unknown Project          33 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
-lab20-cond               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
-homework                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+main.py                  1 hr 44 mins        ██████████████████░░░░░░░   71.07 % 
+Unknown Project          40 mins             ███████░░░░░░░░░░░░░░░░░░   27.65 % 
+lab20-cond               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+homework                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 💻 Operating System: 
-Mac                      3 hrs 10 mins       █████████████████████████   100.00 % 
+Mac                      2 hrs 27 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 48 mins (25.35%)
+⏱ AI Coding Time: 1 min (1.28%)
 
 ✍️ 0 lines written by AI, 49 lines written by hand (0.0% AI-written)
 
-🔤 187,253 Input Tokens, 38,839 Output Tokens
+🔤 33,710 Input Tokens, 1,193 Output Tokens
 
-💵 $2.77 Estimated AI Cost This Week
+💵 $1.68 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 13 AI Prompts
+🧠 1 AI Sessions, 1 AI Prompts
 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 96 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 141 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -182,7 +181,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 07:54:35 UTC
+ Last Updated on 11/12/2026 09:27:17 UTC
 <!--END_SECTION:waka-->
 
 </details>
