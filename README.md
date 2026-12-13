@@ -88,7 +88,7 @@
 > 💡 **Other** is terminal time tracked by WakaTime (tmux, zsh, etc.)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-187%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-190%20hrs%2042%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -127,45 +127,48 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 46 mins        ██████████████████░░░░░░░   72.35 % 
-C                        40 mins             ███████░░░░░░░░░░░░░░░░░░   27.65 % 
+Other                    5 hrs 5 mins        ████████████████████░░░░░   81.86 % 
+C                        40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
+C++                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
 
 🔥 Editors: 
-Ghostty                  1 hr 44 mins        ██████████████████░░░░░░░   71.07 % 
-Neovim                   40 mins             ███████░░░░░░░░░░░░░░░░░░   27.65 % 
-Claude Code              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+Ghostty                  3 hrs 48 mins       ███████████████░░░░░░░░░░   61.28 % 
+Claude Code              54 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+Antigravity Desktop      47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Neovim                   42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
 
 🐱‍💻 Projects: 
-main.py                  1 hr 44 mins        ██████████████████░░░░░░░   71.07 % 
-Unknown Project          40 mins             ███████░░░░░░░░░░░░░░░░░░   27.65 % 
-lab20-cond               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
-homework                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+main.py                  4 hrs 36 mins       ███████████████████░░░░░░   74.12 % 
+Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+과제2_학생배포                 35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+adv_computer_eng         16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
+lab20-cond               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 💻 Operating System: 
-Mac                      2 hrs 27 mins       █████████████████████████   100.00 % 
+Mac                      6 hrs 12 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 min (1.28%)
+⏱ AI Coding Time: 2 hrs 46 mins (44.67%)
 
-✍️ 0 lines written by AI, 49 lines written by hand (0.0% AI-written)
+✍️ 23 lines written by AI, 58 lines written by hand (28.4% AI-written)
 
-🔤 33,710 Input Tokens, 1,193 Output Tokens
+🔤 380,760 Input Tokens, 73,690 Output Tokens
 
-💵 $1.68 Estimated AI Cost This Week
+💵 $6.36 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 1 AI Prompts
+🧠 4 AI Sessions, 57 AI Prompts
 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     23 lines            █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 141 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 28.4% of written lines came from AI
+📝 Concise Prompter — average 208 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
+🔍 Hands-On Reviewer — 74.44% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -181,7 +184,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 09:56:34 UTC
+ Last Updated on 13/12/2026 07:44:59 UTC
 <!--END_SECTION:waka-->
 
 </details>
