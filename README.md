@@ -88,7 +88,7 @@
 > 💡 **Other** is terminal time tracked by WakaTime (tmux, zsh, etc.)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-190%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-191%20hrs%208%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -127,48 +127,49 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 5 mins        ████████████████████░░░░░   81.86 % 
-C                        40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-C++                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
+Other                    5 hrs 33 mins       █████████████████████░░░░   82.42 % 
+C                        40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+C++                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+HTML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
 
 🔥 Editors: 
-Ghostty                  3 hrs 48 mins       ███████████████░░░░░░░░░░   61.28 % 
-Claude Code              54 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
-Antigravity Desktop      47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-Neovim                   42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+Ghostty                  4 hrs 6 mins        ███████████████░░░░░░░░░░   60.97 % 
+Antigravity Desktop      58 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+Claude Code              57 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+Neovim                   42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
 
 🐱‍💻 Projects: 
-main.py                  4 hrs 36 mins       ███████████████████░░░░░░   74.12 % 
-Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
-과제2_학생배포                 35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-adv_computer_eng         16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
-lab20-cond               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
+main.py                  5 hrs 4 mins        ███████████████████░░░░░░   75.41 % 
+Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
+과제2_학생배포                 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
+adv_computer_eng         16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
+copy_homework_final      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 💻 Operating System: 
-Mac                      6 hrs 12 mins       █████████████████████████   100.00 % 
+Mac                      6 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 46 mins (44.67%)
+⏱ AI Coding Time: 3 hrs 12 mins (47.56%)
 
-✍️ 23 lines written by AI, 58 lines written by hand (28.4% AI-written)
+✍️ 130 lines written by AI, 58 lines written by hand (69.15% AI-written)
 
-🔤 380,760 Input Tokens, 73,690 Output Tokens
+🔤 752,430 Input Tokens, 83,934 Output Tokens
 
-💵 $6.36 Estimated AI Cost This Week
+💵 $6.90 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 57 AI Prompts
+🧠 6 AI Sessions, 78 AI Prompts
 
-Opus                     23 lines            █████████████████████████   100.00 % 
+Opus                     130 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 28.4% of written lines came from AI
-📝 Concise Prompter — average 208 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🔍 Hands-On Reviewer — 74.44% of changed lines were hand-edited
+🤖 AI-Driven — 69.15% of written lines came from AI
+📝 Concise Prompter — average 228 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
+🚀 High AI Trust — 34.01% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -184,7 +185,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 07:44:59 UTC
+ Last Updated on 14/12/2026 08:13:46 UTC
 <!--END_SECTION:waka-->
 
 </details>
