@@ -127,32 +127,32 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 33 mins       █████████████████████░░░░   82.42 % 
-C                        40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
-C++                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
-HTML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Other                    4 hrs 37 mins       ████████████████████░░░░░   79.62 % 
+C                        40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+C++                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+HTML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
 
 🔥 Editors: 
-Ghostty                  4 hrs 6 mins        ███████████████░░░░░░░░░░   60.97 % 
-Antigravity Desktop      58 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-Claude Code              57 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
-Neovim                   42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
+Ghostty                  3 hrs 10 mins       ██████████████░░░░░░░░░░░   54.74 % 
+Antigravity Desktop      58 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+Claude Code              57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
+Neovim                   42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
 
 🐱‍💻 Projects: 
-main.py                  5 hrs 4 mins        ███████████████████░░░░░░   75.41 % 
-Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
-과제2_학생배포                 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-adv_computer_eng         16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
-copy_homework_final      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+main.py                  4 hrs 9 mins        ██████████████████░░░░░░░   71.48 % 
+Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
+과제2_학생배포                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
+adv_computer_eng         16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+copy_homework_final      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 
 💻 Operating System: 
-Mac                      6 hrs 44 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 48 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 12 mins (47.56%)
+⏱ AI Coding Time: 3 hrs 12 mins (55.15%)
 
 ✍️ 130 lines written by AI, 58 lines written by hand (69.15% AI-written)
 
@@ -185,7 +185,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 08:13:46 UTC
+ Last Updated on 15/12/2026 14:23:43 UTC
 <!--END_SECTION:waka-->
 
 </details>
