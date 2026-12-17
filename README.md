@@ -105,9 +105,9 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1226 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
-🌆 Daytime                5650 commits        █████████░░░░░░░░░░░░░░░░   37.45 % 
-🌃 Evening                4702 commits        ████████░░░░░░░░░░░░░░░░░   31.16 % 
+🌞 Morning                1226 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
+🌆 Daytime                5653 commits        █████████░░░░░░░░░░░░░░░░   37.45 % 
+🌃 Evening                4704 commits        ████████░░░░░░░░░░░░░░░░░   31.17 % 
 🌙 Night                  3510 commits        ██████░░░░░░░░░░░░░░░░░░░   23.26 % 
 ```
 📅 **I'm Most Productive on Friday** 
@@ -115,11 +115,11 @@
 ```text
 Monday                   1933 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.81 % 
 Tuesday                  2306 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
-Wednesday                2498 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
-Thursday                 2001 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
-Friday                   3168 commits        █████░░░░░░░░░░░░░░░░░░░░   21.00 % 
-Saturday                 1994 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
-Sunday                   1188 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 % 
+Wednesday                2498 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
+Thursday                 2004 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
+Friday                   3169 commits        █████░░░░░░░░░░░░░░░░░░░░   21.00 % 
+Saturday                 1994 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+Sunday                   1189 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
 ```
 
 
@@ -127,34 +127,34 @@ Sunday                   1188 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    4 hrs 37 mins       ████████████████████░░░░░   79.62 % 
-C                        40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-C++                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
-HTML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+Other                    3 hrs 50 mins       ██████████████████████░░░   86.11 % 
+C++                      26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.04 % 
+C                        6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+HTML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
 
 🔥 Editors: 
-Ghostty                  3 hrs 10 mins       ██████████████░░░░░░░░░░░   54.74 % 
-Antigravity Desktop      58 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
-Claude Code              57 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
-Neovim                   42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
+Ghostty                  2 hrs 24 mins       █████████████░░░░░░░░░░░░   53.74 % 
+Antigravity Desktop      58 mins             █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
+Claude Code              57 mins             █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+Neovim                   8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.04 % 
 
 🐱‍💻 Projects: 
-main.py                  4 hrs 9 mins        ██████████████████░░░░░░░   71.48 % 
-Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
-과제2_학생배포                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
-adv_computer_eng         16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
-copy_homework_final      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
+main.py                  3 hrs 22 mins       ███████████████████░░░░░░   75.53 % 
+과제2_학생배포                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+adv_computer_eng         16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+Unknown Project          8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.04 % 
+copy_homework_final      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 💻 Operating System: 
-Mac                      5 hrs 48 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 28 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 12 mins (55.15%)
+⏱ AI Coding Time: 3 hrs 12 mins (71.77%)
 
-✍️ 130 lines written by AI, 58 lines written by hand (69.15% AI-written)
+✍️ 130 lines written by AI, 9 lines written by hand (93.53% AI-written)
 
 🔤 752,430 Input Tokens, 83,934 Output Tokens
 
@@ -166,10 +166,10 @@ Opus                     130 lines           ███████████�
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 69.15% of written lines came from AI
+🤖 AI-Driven — 93.53% of written lines came from AI
 📝 Concise Prompter — average 228 characters per prompt
 🔁 Iterative Prompter — average 13 prompts per session
-🚀 High AI Trust — 34.01% of changed lines were hand-edited
+🚀 High AI Trust — 6.47% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -185,7 +185,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 08:51:26 UTC
+ Last Updated on 17/12/2026 00:35:58 UTC
 <!--END_SECTION:waka-->
 
 </details>
