@@ -127,44 +127,22 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    30 mins             ██████████████████████░░░   89.75 % 
-HTML                     3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Ghostty                  19 mins             ██████████████░░░░░░░░░░░   57.31 % 
-Antigravity Desktop      9 mins              ███████░░░░░░░░░░░░░░░░░░   28.30 % 
-Claude Code              4 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-main.py                  28 mins             █████████████████████░░░░   85.61 % 
-copy_homework_final      2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
-parksangmin              1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
-과제2_학생배포                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      33 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 mins (76.74%)
-
-✍️ 107 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 405,380 Input Tokens, 11,437 Output Tokens
-
-💵 $2.22 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 17 AI Prompts
-
-Opus                     107 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 151 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Java** 
@@ -180,7 +158,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 21:40:41 UTC
+ Last Updated on 20/12/2026 21:56:08 UTC
 <!--END_SECTION:waka-->
 
 </details>
