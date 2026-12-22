@@ -88,7 +88,7 @@
 > 💡 **Other** is terminal time tracked by WakaTime (tmux, zsh, etc.)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-191%20hrs%208%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-191%20hrs%2021%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -127,22 +127,43 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    40 mins             ████████████████████████░   94.01 % 
+C++                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Ghostty                  36 mins             █████████████████████░░░░   85.14 % 
+Claude Code              3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Neovim                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+main.py                  36 mins             █████████████████████░░░░   85.14 % 
+jakes-resume             3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Unknown Project          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      42 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 13 mins (31.1%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 26,049 Input Tokens, 7,222 Output Tokens
+
+💵 $0.41 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 2 AI Prompts
+
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 51 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -158,7 +179,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 21:56:08 UTC
+ Last Updated on 22/12/2026 01:01:57 UTC
 <!--END_SECTION:waka-->
 
 </details>
