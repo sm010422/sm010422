@@ -88,7 +88,7 @@
 > 💡 **Other** is terminal time tracked by WakaTime (tmux, zsh, etc.)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-191%20hrs%2052%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-192%20hrs%2014%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -127,47 +127,47 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 12 mins        █████████████████████░░░░   83.36 % 
-Go                       6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
-Markdown                 4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
-C++                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Other                    1 hr 33 mins        ███████████████████░░░░░░   75.73 % 
+Python                   10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
+Go                       6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
+Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
 
 🔥 Editors: 
-Ghostty                  1 hr 3 mins         ██████████████████░░░░░░░   73.27 % 
-Claude Code              20 mins             ██████░░░░░░░░░░░░░░░░░░░   23.79 % 
-Neovim                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+Ghostty                  1 hr 24 mins        █████████████████░░░░░░░░   68.60 % 
+Claude Code              36 mins             ███████░░░░░░░░░░░░░░░░░░   29.34 % 
+Neovim                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
 
 🐱‍💻 Projects: 
-main.py                  1 hr 3 mins         ██████████████████░░░░░░░   73.27 % 
-lazyredis                8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
-portfolio                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
-jakes-resume             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+main.py                  1 hr 24 mins        █████████████████░░░░░░░░   68.60 % 
+jakes-resume             19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+lazyredis                8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+portfolio                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 
 💻 Operating System: 
-Mac                      1 hr 26 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 3 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 44 mins (51.36%)
+⏱ AI Coding Time: 1 hr 5 mins (53.29%)
 
-✍️ 1,546 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,170 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 235,061 Input Tokens, 63,674 Output Tokens
+🔤 537,773 Input Tokens, 153,892 Output Tokens
 
-💵 $3.33 Estimated AI Cost This Week
+💵 $8.64 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 6 AI Prompts
+🧠 6 AI Sessions, 9 AI Prompts
 
-Opus                     1,546 lines         █████████████████████████   100.00 % 
+Opus                     2,170 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,487 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📄 Detailed Prompter — average 1,012 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -184,7 +184,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 22:21:41 UTC
+ Last Updated on 27/12/2026 22:39:12 UTC
 <!--END_SECTION:waka-->
 
 </details>
