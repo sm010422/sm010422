@@ -127,41 +127,41 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    54 mins             ████████████████░░░░░░░░░   64.38 % 
-Python                   10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-Markdown                 8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
-Go                       6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
-TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
+Other                    50 mins             █████████████████░░░░░░░░   69.61 % 
+Python                   10 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
+Markdown                 7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
+TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 
 🔥 Editors: 
-Ghostty                  49 mins             ███████████████░░░░░░░░░░   58.44 % 
-Claude Code              35 mins             ██████████░░░░░░░░░░░░░░░   41.56 % 
+Ghostty                  45 mins             ████████████████░░░░░░░░░   62.64 % 
+Claude Code              27 mins             █████████░░░░░░░░░░░░░░░░   37.36 % 
 
 🐱‍💻 Projects: 
-main.py                  49 mins             ███████████████░░░░░░░░░░   58.44 % 
-jakes-resume             15 mins             █████░░░░░░░░░░░░░░░░░░░░   18.42 % 
-lazyredis                8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
-portfolio                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
-modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+main.py                  45 mins             ████████████████░░░░░░░░░   62.64 % 
+jakes-resume             15 mins             █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
+portfolio                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+k3s-msa-infrastructure   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
 
 💻 Operating System: 
-Mac                      1 hr 24 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 12 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 56 mins (66.56%)
+⏱ AI Coding Time: 48 mins (66.46%)
 
-✍️ 2,216 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 821 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 531,792 Input Tokens, 156,193 Output Tokens
+🔤 390,753 Input Tokens, 116,263 Output Tokens
 
-💵 $8.75 Estimated AI Cost This Week
+💵 $6.65 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 8 AI Prompts
+🧠 4 AI Sessions, 8 AI Prompts
 
-Opus                     2,216 lines         █████████████████████████   100.00 % 
+Opus                     821 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
@@ -183,7 +183,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 02:07:24 UTC
+ Last Updated on 29/12/2026 23:57:30 UTC
 <!--END_SECTION:waka-->
 
 </details>
