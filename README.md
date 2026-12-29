@@ -127,46 +127,45 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 33 mins        ███████████████████░░░░░░   75.73 % 
-Python                   10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
-Go                       6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
-Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
+Other                    54 mins             ████████████████░░░░░░░░░   64.38 % 
+Python                   10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Markdown                 8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+Go                       6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
+TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 
 🔥 Editors: 
-Ghostty                  1 hr 24 mins        █████████████████░░░░░░░░   68.60 % 
-Claude Code              36 mins             ███████░░░░░░░░░░░░░░░░░░   29.34 % 
-Neovim                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Ghostty                  49 mins             ███████████████░░░░░░░░░░   58.44 % 
+Claude Code              35 mins             ██████████░░░░░░░░░░░░░░░   41.56 % 
 
 🐱‍💻 Projects: 
-main.py                  1 hr 24 mins        █████████████████░░░░░░░░   68.60 % 
-jakes-resume             19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
-lazyredis                8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
-portfolio                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
-modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
+main.py                  49 mins             ███████████████░░░░░░░░░░   58.44 % 
+jakes-resume             15 mins             █████░░░░░░░░░░░░░░░░░░░░   18.42 % 
+lazyredis                8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+portfolio                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
+modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
 
 💻 Operating System: 
-Mac                      2 hrs 3 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 24 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 5 mins (53.29%)
+⏱ AI Coding Time: 56 mins (66.56%)
 
-✍️ 2,170 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,216 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 537,773 Input Tokens, 153,892 Output Tokens
+🔤 531,792 Input Tokens, 156,193 Output Tokens
 
-💵 $8.64 Estimated AI Cost This Week
+💵 $8.75 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 9 AI Prompts
+🧠 5 AI Sessions, 8 AI Prompts
 
-Opus                     2,170 lines         █████████████████████████   100.00 % 
+Opus                     2,216 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,012 characters per prompt
+📄 Detailed Prompter — average 1,134 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -184,7 +183,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 22:39:12 UTC
+ Last Updated on 29/12/2026 02:07:24 UTC
 <!--END_SECTION:waka-->
 
 </details>
