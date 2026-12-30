@@ -88,13 +88,13 @@
 > 💡 **Other** is terminal time tracked by WakaTime (tmux, zsh, etc.)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-192%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-192%20hrs%2050%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 276.0 kB Used in GitHub's Storage 
  > 
-> 🏆 1,913 Contributions in the Year 2026
+> 🏆 1,915 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -106,18 +106,18 @@
 
 ```text
 🌞 Morning                1226 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
-🌆 Daytime                5654 commits        █████████░░░░░░░░░░░░░░░░   37.46 % 
+🌆 Daytime                5655 commits        █████████░░░░░░░░░░░░░░░░   37.46 % 
 🌃 Evening                4704 commits        ████████░░░░░░░░░░░░░░░░░   31.16 % 
-🌙 Night                  3510 commits        ██████░░░░░░░░░░░░░░░░░░░   23.25 % 
+🌙 Night                  3511 commits        ██████░░░░░░░░░░░░░░░░░░░   23.26 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   1933 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.81 % 
+Monday                   1933 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
 Tuesday                  2306 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
-Wednesday                2499 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
-Thursday                 2004 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
-Friday                   3169 commits        █████░░░░░░░░░░░░░░░░░░░░   21.00 % 
+Wednesday                2500 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
+Thursday                 2005 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
+Friday                   3169 commits        █████░░░░░░░░░░░░░░░░░░░░   20.99 % 
 Saturday                 1994 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
 Sunday                   1189 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
 ```
@@ -127,46 +127,46 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    50 mins             █████████████████░░░░░░░░   69.61 % 
-Python                   10 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
-Markdown                 7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
-TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+Other                    54 mins             ███████████████░░░░░░░░░░   58.66 % 
+Python                   19 mins             █████░░░░░░░░░░░░░░░░░░░░   20.71 % 
+JSON                     14 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
+Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
 
 🔥 Editors: 
-Ghostty                  45 mins             ████████████████░░░░░░░░░   62.64 % 
-Claude Code              27 mins             █████████░░░░░░░░░░░░░░░░   37.36 % 
+Claude Code              48 mins             █████████████░░░░░░░░░░░░   51.98 % 
+Ghostty                  45 mins             ████████████░░░░░░░░░░░░░   48.02 % 
 
 🐱‍💻 Projects: 
-main.py                  45 mins             ████████████████░░░░░░░░░   62.64 % 
-jakes-resume             15 mins             █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
-portfolio                4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
-modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
-k3s-msa-infrastructure   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
+main.py                  45 mins             ████████████░░░░░░░░░░░░░   48.02 % 
+personal-knowledge-graph-28 mins             ███████░░░░░░░░░░░░░░░░░░   29.98 % 
+jakes-resume             15 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
+modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+portfolio                1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
 
 💻 Operating System: 
-Mac                      1 hr 12 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 33 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 48 mins (66.46%)
+⏱ AI Coding Time: 1 hr 6 mins (71.08%)
 
-✍️ 821 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 767 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 390,753 Input Tokens, 116,263 Output Tokens
+🔤 419,102 Input Tokens, 124,354 Output Tokens
 
-💵 $6.65 Estimated AI Cost This Week
+💵 $7.37 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 8 AI Prompts
+🧠 4 AI Sessions, 12 AI Prompts
 
-Opus                     821 lines           █████████████████████████   100.00 % 
+Opus                     767 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,134 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📄 Detailed Prompter — average 747 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -183,7 +183,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 23:57:30 UTC
+ Last Updated on 30/12/2026 23:59:00 UTC
 <!--END_SECTION:waka-->
 
 </details>
