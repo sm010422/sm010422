@@ -88,7 +88,7 @@
 > 💡 **Other** is terminal time tracked by WakaTime (tmux, zsh, etc.)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-192%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-193%20hrs%2029%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -127,46 +127,47 @@ Sunday                   1189 commits        ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    54 mins             ███████████████░░░░░░░░░░   58.66 % 
-Python                   19 mins             █████░░░░░░░░░░░░░░░░░░░░   20.71 % 
-JSON                     14 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-TeX                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
-Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
+Other                    1 hr 48 mins        ██████████████████░░░░░░░   73.74 % 
+Python                   19 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.16 % 
+JSON                     14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
+TeX                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
 
 🔥 Editors: 
-Claude Code              48 mins             █████████████░░░░░░░░░░░░   51.98 % 
-Ghostty                  45 mins             ████████████░░░░░░░░░░░░░   48.02 % 
+Claude Code              1 hr 14 mins        █████████████░░░░░░░░░░░░   50.21 % 
+Ghostty                  55 mins             █████████░░░░░░░░░░░░░░░░   37.82 % 
+iTerm2                   17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
 
 🐱‍💻 Projects: 
-main.py                  45 mins             ████████████░░░░░░░░░░░░░   48.02 % 
-personal-knowledge-graph-28 mins             ███████░░░░░░░░░░░░░░░░░░   29.98 % 
-jakes-resume             15 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
-modern_Society_and_Psycho3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-portfolio                1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+main.py                  1 hr 13 mins        ████████████░░░░░░░░░░░░░   49.79 % 
+personal-knowledge-graph-28 mins             █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+modern_Society_and_Psycho26 mins             █████░░░░░░░░░░░░░░░░░░░░   18.02 % 
+jakes-resume             15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+ghostty                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 💻 Operating System: 
-Mac                      1 hr 33 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 27 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 6 mins (71.08%)
+⏱ AI Coding Time: 1 hr 36 mins (65.45%)
 
 ✍️ 767 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 419,102 Input Tokens, 124,354 Output Tokens
+🔤 694,772 Input Tokens, 156,183 Output Tokens
 
-💵 $7.37 Estimated AI Cost This Week
+💵 $9.75 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 12 AI Prompts
+🧠 4 AI Sessions, 29 AI Prompts
 
 Opus                     767 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 747 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 73 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -183,7 +184,7 @@ Ruby                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 23:59:00 UTC
+ Last Updated on 31/12/2026 23:54:34 UTC
 <!--END_SECTION:waka-->
 
 </details>
